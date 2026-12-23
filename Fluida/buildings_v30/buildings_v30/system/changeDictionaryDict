@@ -1,0 +1,189 @@
+FoamFile
+{
+	version	2.0;
+	format	binary;
+	class	dictionary;
+	location	"system";
+	object	changeDictionaryDict;
+}
+p
+{
+	boundaryField
+	{
+		inlet
+		{
+			type	zeroGradient;
+		}
+		outlet
+		{
+			type	fixedValue;
+			value	uniform 0;
+		}
+		right
+		{
+			type	symmetry;
+		}
+		left
+		{
+			type	symmetry;
+		}
+		bottom
+		{
+			type	zeroGradient;
+		}
+		top
+		{
+			type	symmetry;
+		}
+		buildings
+		{
+			type	zeroGradient;
+		}
+	}
+}
+U
+{
+	boundaryField
+	{
+		inlet
+		{
+			type	atmBoundaryLayerInletVelocity;
+			flowDir	(1 0 0);
+			zDir	(0 0 1);
+			Uref	30.0;
+			Zref	1.0;
+			z0	uniform 0.1;
+			d	uniform 0.0;
+		}
+		outlet
+		{
+			type	pressureInletOutletVelocity;
+		}
+		right
+		{
+			type	symmetry;
+		}
+		left
+		{
+			type	symmetry;
+		}
+		bottom
+		{
+			type	noSlip;
+		}
+		top
+		{
+			type	symmetry;
+		}
+		buildings
+		{
+			type	noSlip;
+		}
+	}
+}
+k
+{
+	boundaryField
+	{
+		inlet
+		{
+			type	atmBoundaryLayerInletK;
+			flowDir	(1 0 0);
+			zDir	(0 0 1);
+			Uref	30.0;
+			Zref	1.0;
+			z0	uniform 0.1;
+			d	uniform 0.0;
+		}
+		outlet
+		{
+			type	zeroGradient;
+		}
+		right
+		{
+			type	symmetry;
+		}
+		left
+		{
+			type	symmetry;
+		}
+		bottom
+		{
+			type	kqRWallFunction;
+		}
+		top
+		{
+			type	symmetry;
+		}
+		buildings
+		{
+			type	kqRWallFunction;
+		}
+	}
+}
+epsilon
+{
+	boundaryField
+	{
+		inlet
+		{
+			type	atmBoundaryLayerInletEpsilon;
+			flowDir	(1 0 0);
+			zDir	(0 0 1);
+			Uref	30.0;
+			Zref	1.0;
+			z0	uniform 0.1;
+			d	uniform 0.0;
+		}
+		outlet
+		{
+			type	zeroGradient;
+		}
+		right
+		{
+			type	symmetry;
+		}
+		left
+		{
+			type	symmetry;
+		}
+		bottom
+		{
+			type	epsilonWallFunction;
+		}
+		top
+		{
+			type	symmetry;
+		}
+		buildings
+		{
+			type	epsilonWallFunction;
+		}
+	}
+}
+nut
+{
+	boundaryField
+	{
+		right
+		{
+			type	symmetry;
+		}
+		left
+		{
+			type	symmetry;
+		}
+		bottom
+		{
+			type	nutUWallFunction;
+		}
+		top
+		{
+			type	symmetry;
+		}
+		buildings
+		{
+			type	nutUWallFunction;
+		}
+	}
+}

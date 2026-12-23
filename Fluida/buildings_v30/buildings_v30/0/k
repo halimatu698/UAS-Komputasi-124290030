@@ -1,0 +1,50 @@
+FoamFile
+{
+	version	2.0;
+	format	binary;
+	class	volScalarField;
+	location	"0";
+	object	k;
+	arch	"LSB;label=32;scalar=64";
+}
+dimensions	[0 2 -2 0 0 0 0];
+internalField	uniform 0.009999999776482582;
+boundaryField
+{
+	inlet
+	{
+		type	atmBoundaryLayerInletK;
+		flowDir	(1 0 0);
+		zDir	(0 0 1);
+		Uref	30.0;
+		Zref	1.0;
+		z0	uniform 0.1;
+		d	uniform 0.0;
+	}
+	outlet
+	{
+		type	zeroGradient;
+	}
+	right
+	{
+		type	symmetry;
+	}
+	left
+	{
+		type	symmetry;
+	}
+	bottom
+	{
+		type	kqRWallFunction;
+		value	uniform 0.009999999776482582;
+	}
+	top
+	{
+		type	symmetry;
+	}
+	buildings
+	{
+		type	kqRWallFunction;
+		value	uniform 0.009999999776482582;
+	}
+}

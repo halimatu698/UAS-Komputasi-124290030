@@ -1,0 +1,32 @@
+{
+    "nodeCount": 44443,
+    "faceCount": 43285,
+    "nodeArraySize": 175456,
+    "cellCount": 133235,
+    "trackedFiles": [
+        {
+            "logicalName": "points",
+            "fileName": "points",
+            "modifiedTime": "2026-12-17T13:44:15.442357100",
+            "size": 4458251
+        },
+        {
+            "logicalName": "faces",
+            "fileName": "faces",
+            "modifiedTime": "2026-12-17T13:44:15.463939",
+            "size": 9204721
+        },
+        {
+            "logicalName": "owner",
+            "fileName": "owner",
+            "modifiedTime": "2026-12-17T13:44:15.466967900",
+            "size": 1806543
+        },
+        {
+            "logicalName": "neighbour",
+            "fileName": "neighbour",
+            "modifiedTime": "2026-12-17T13:44:15.444880600",
+            "size": 1633407
+        }
+    ]
+}

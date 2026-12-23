@@ -1,0 +1,884 @@
+FoamFile
+{
+	version	2.0;
+	class	dictionary;
+	format	ascii;
+	location	"system";
+	object	snappyHexMeshDict;
+}
+castellatedMesh	true;
+snap	true;
+addLayers	false;
+geometry
+{
+	buildings.stl
+	{
+		type	triSurfaceMesh;
+		simflowType	brep;
+		topoType	compound;
+		name	buildings;
+		faceGroups
+		{
+			face_1
+			{
+				name	buildings;
+			}
+			face_2
+			{
+				name	buildings;
+			}
+			face_3
+			{
+				name	buildings;
+			}
+			face_4
+			{
+				name	buildings;
+			}
+			face_5
+			{
+				name	buildings;
+			}
+			face_6
+			{
+				name	buildings;
+			}
+			face_7
+			{
+				name	buildings;
+			}
+			face_8
+			{
+				name	buildings;
+			}
+			face_9
+			{
+				name	buildings;
+			}
+			face_10
+			{
+				name	buildings;
+			}
+			face_11
+			{
+				name	buildings;
+			}
+			face_12
+			{
+				name	buildings;
+			}
+			face_13
+			{
+				name	buildings;
+			}
+			face_14
+			{
+				name	buildings;
+			}
+			face_15
+			{
+				name	buildings;
+			}
+			face_16
+			{
+				name	buildings;
+			}
+			face_17
+			{
+				name	buildings;
+			}
+			face_18
+			{
+				name	buildings;
+			}
+			face_19
+			{
+				name	buildings;
+			}
+			face_20
+			{
+				name	buildings;
+			}
+			face_21
+			{
+				name	buildings;
+			}
+			face_22
+			{
+				name	buildings;
+			}
+			face_23
+			{
+				name	buildings;
+			}
+			face_24
+			{
+				name	buildings;
+			}
+			face_25
+			{
+				name	buildings;
+			}
+			face_26
+			{
+				name	buildings;
+			}
+			face_27
+			{
+				name	buildings;
+			}
+			face_28
+			{
+				name	buildings;
+			}
+			face_29
+			{
+				name	buildings;
+			}
+			face_30
+			{
+				name	buildings;
+			}
+			face_31
+			{
+				name	buildings;
+			}
+			face_32
+			{
+				name	buildings;
+			}
+			face_33
+			{
+				name	buildings;
+			}
+			face_34
+			{
+				name	buildings;
+			}
+			face_35
+			{
+				name	buildings;
+			}
+			face_36
+			{
+				name	buildings;
+			}
+			face_37
+			{
+				name	buildings;
+			}
+			face_38
+			{
+				name	buildings;
+			}
+			face_39
+			{
+				name	buildings;
+			}
+			face_40
+			{
+				name	buildings;
+			}
+			face_41
+			{
+				name	buildings;
+			}
+			face_42
+			{
+				name	buildings;
+			}
+			face_43
+			{
+				name	buildings;
+			}
+			face_44
+			{
+				name	buildings;
+			}
+			face_45
+			{
+				name	buildings;
+			}
+			face_46
+			{
+				name	buildings;
+			}
+			face_47
+			{
+				name	buildings;
+			}
+			face_48
+			{
+				name	buildings;
+			}
+			face_49
+			{
+				name	buildings;
+			}
+			face_50
+			{
+				name	buildings;
+			}
+			face_51
+			{
+				name	buildings;
+			}
+			face_52
+			{
+				name	buildings;
+			}
+			face_53
+			{
+				name	buildings;
+			}
+			face_54
+			{
+				name	buildings;
+			}
+			face_55
+			{
+				name	buildings;
+			}
+			face_56
+			{
+				name	buildings;
+			}
+			face_57
+			{
+				name	buildings;
+			}
+			face_58
+			{
+				name	buildings;
+			}
+			face_59
+			{
+				name	buildings;
+			}
+			face_60
+			{
+				name	buildings;
+			}
+			face_61
+			{
+				name	buildings;
+			}
+			face_62
+			{
+				name	buildings;
+			}
+			face_63
+			{
+				name	buildings;
+			}
+			face_64
+			{
+				name	buildings;
+			}
+			face_65
+			{
+				name	buildings;
+			}
+			face_66
+			{
+				name	buildings;
+			}
+			face_67
+			{
+				name	buildings;
+			}
+			face_68
+			{
+				name	buildings;
+			}
+			face_69
+			{
+				name	buildings;
+			}
+			face_70
+			{
+				name	buildings;
+			}
+			face_71
+			{
+				name	buildings;
+			}
+			face_72
+			{
+				name	buildings;
+			}
+			face_73
+			{
+				name	buildings;
+			}
+			face_74
+			{
+				name	buildings;
+			}
+			face_75
+			{
+				name	buildings;
+			}
+			face_76
+			{
+				name	buildings;
+			}
+			face_77
+			{
+				name	buildings;
+			}
+			face_78
+			{
+				name	buildings;
+			}
+			face_79
+			{
+				name	buildings;
+			}
+			face_80
+			{
+				name	buildings;
+			}
+			face_81
+			{
+				name	buildings;
+			}
+			face_82
+			{
+				name	buildings;
+			}
+			face_83
+			{
+				name	buildings;
+			}
+			face_84
+			{
+				name	buildings;
+			}
+			face_85
+			{
+				name	buildings;
+			}
+			face_86
+			{
+				name	buildings;
+			}
+			face_87
+			{
+				name	buildings;
+			}
+			face_88
+			{
+				name	buildings;
+			}
+			face_89
+			{
+				name	buildings;
+			}
+			face_90
+			{
+				name	buildings;
+			}
+			face_91
+			{
+				name	buildings;
+			}
+			face_92
+			{
+				name	buildings;
+			}
+			face_93
+			{
+				name	buildings;
+			}
+			face_94
+			{
+				name	buildings;
+			}
+			face_95
+			{
+				name	buildings;
+			}
+			face_96
+			{
+				name	buildings;
+			}
+			face_97
+			{
+				name	buildings;
+			}
+			face_98
+			{
+				name	buildings;
+			}
+			face_99
+			{
+				name	buildings;
+			}
+			face_100
+			{
+				name	buildings;
+			}
+			face_101
+			{
+				name	buildings;
+			}
+			face_102
+			{
+				name	buildings;
+			}
+			face_103
+			{
+				name	buildings;
+			}
+			face_104
+			{
+				name	buildings;
+			}
+			face_105
+			{
+				name	buildings;
+			}
+			face_106
+			{
+				name	buildings;
+			}
+			face_107
+			{
+				name	buildings;
+			}
+			face_108
+			{
+				name	buildings;
+			}
+			face_109
+			{
+				name	buildings;
+			}
+			face_110
+			{
+				name	buildings;
+			}
+			face_111
+			{
+				name	buildings;
+			}
+			face_112
+			{
+				name	buildings;
+			}
+			face_113
+			{
+				name	buildings;
+			}
+			face_114
+			{
+				name	buildings;
+			}
+			face_115
+			{
+				name	buildings;
+			}
+			face_116
+			{
+				name	buildings;
+			}
+			face_117
+			{
+				name	buildings;
+			}
+			face_118
+			{
+				name	buildings;
+			}
+			face_119
+			{
+				name	buildings;
+			}
+			face_120
+			{
+				name	buildings;
+			}
+			face_121
+			{
+				name	buildings;
+			}
+			face_122
+			{
+				name	buildings;
+			}
+			face_123
+			{
+				name	buildings;
+			}
+			face_124
+			{
+				name	buildings;
+			}
+			face_125
+			{
+				name	buildings;
+			}
+			face_126
+			{
+				name	buildings;
+			}
+			face_127
+			{
+				name	buildings;
+			}
+			face_128
+			{
+				name	buildings;
+			}
+			face_129
+			{
+				name	buildings;
+			}
+			face_130
+			{
+				name	buildings;
+			}
+			face_131
+			{
+				name	buildings;
+			}
+			face_132
+			{
+				name	buildings;
+			}
+			face_133
+			{
+				name	buildings;
+			}
+			face_134
+			{
+				name	buildings;
+			}
+			face_135
+			{
+				name	buildings;
+			}
+			face_136
+			{
+				name	buildings;
+			}
+			face_137
+			{
+				name	buildings;
+			}
+			face_138
+			{
+				name	buildings;
+			}
+			face_139
+			{
+				name	buildings;
+			}
+			face_140
+			{
+				name	buildings;
+			}
+			face_141
+			{
+				name	buildings;
+			}
+			face_142
+			{
+				name	buildings;
+			}
+			face_143
+			{
+				name	buildings;
+			}
+			face_144
+			{
+				name	buildings;
+			}
+			face_145
+			{
+				name	buildings;
+			}
+			face_146
+			{
+				name	buildings;
+			}
+			face_147
+			{
+				name	buildings;
+			}
+			face_148
+			{
+				name	buildings;
+			}
+			face_149
+			{
+				name	buildings;
+			}
+			face_150
+			{
+				name	buildings;
+			}
+			face_151
+			{
+				name	buildings;
+			}
+			face_152
+			{
+				name	buildings;
+			}
+			face_153
+			{
+				name	buildings;
+			}
+			face_154
+			{
+				name	buildings;
+			}
+			face_155
+			{
+				name	buildings;
+			}
+			face_156
+			{
+				name	buildings;
+			}
+			face_157
+			{
+				name	buildings;
+			}
+			face_158
+			{
+				name	buildings;
+			}
+			face_159
+			{
+				name	buildings;
+			}
+			face_160
+			{
+				name	buildings;
+			}
+			face_161
+			{
+				name	buildings;
+			}
+			face_162
+			{
+				name	buildings;
+			}
+			face_163
+			{
+				name	buildings;
+			}
+			face_164
+			{
+				name	buildings;
+			}
+			face_165
+			{
+				name	buildings;
+			}
+			face_166
+			{
+				name	buildings;
+			}
+			face_167
+			{
+				name	buildings;
+			}
+			face_168
+			{
+				name	buildings;
+			}
+			face_169
+			{
+				name	buildings;
+			}
+			face_170
+			{
+				name	buildings;
+			}
+			face_171
+			{
+				name	buildings;
+			}
+			face_172
+			{
+				name	buildings;
+			}
+			face_173
+			{
+				name	buildings;
+			}
+			face_174
+			{
+				name	buildings;
+			}
+			face_175
+			{
+				name	buildings;
+			}
+			face_176
+			{
+				name	buildings;
+			}
+			face_177
+			{
+				name	buildings;
+			}
+			face_178
+			{
+				name	buildings;
+			}
+			face_179
+			{
+				name	buildings;
+			}
+			face_180
+			{
+				name	buildings;
+			}
+		}
+	}
+	refinement.stl
+	{
+		type	triSurfaceMesh;
+		simflowType	primitive;
+		primitiveType	box;
+		name	refinement;
+		max	(230 80 85);
+		min	(-20 -80 0);
+		faceGroups
+		{
+			x_min
+			{
+				name	refinement;
+			}
+			x_max
+			{
+				name	refinement;
+			}
+			y_min
+			{
+				name	refinement;
+			}
+			y_max
+			{
+				name	refinement;
+			}
+			z_min
+			{
+				name	refinement;
+			}
+			z_max
+			{
+				name	refinement;
+			}
+		}
+	}
+}
+castellatedMeshControls
+{
+	locationInMesh	(0 0 160);
+	refinementSurfaces
+	{
+		buildings
+		{
+			level	( 2 4 );
+			patchInfo
+			{
+				type	wall;
+			}
+		}
+	}
+	refinementRegions
+	{
+		refinement
+		{
+			mode	inside;
+			levels	((1.0E30 1));
+		}
+	}
+	limitRegions
+	{
+	}
+	features	
+	(
+	{
+		file	"buildings.eMesh";
+		levels	((0 0));
+	}
+	);
+	maxLocalCells	2000000;
+	maxGlobalCells	50000000;
+	nCellsBetweenLevels	4;
+	maxLoadUnbalance	0.1;
+	minRefinementCells	10;
+	resolveFeatureAngle	30.0;
+	allowFreeStandingZoneFaces	true;
+}
+snapControls
+{
+	tolerance	1.0;
+	nSmoothPatch	3;
+	nSolveIter	500;
+	nRelaxIter	5;
+	nFeatureSnapIter	10;
+	implicitFeatureSnap	false;
+	explicitFeatureSnap	true;
+	multiRegionFeatureSnap	true;
+	avoidDiagonal	false;
+	releasePoints	false;
+	nFaceSplitInterval	5;
+}
+addLayersControls
+{
+	layers
+	{
+	}
+	relativeSizes	true;
+	minThickness	0.1;
+	firstLayerThickness	0.2;
+	expansionRatio	1.25;
+	nGrow	0;
+	featureAngle	180.0;
+	maxFaceThicknessRatio	0.5;
+	nSmoothSurfaceNormals	5;
+	nSmoothThickness	10;
+	minMedialAxisAngle	90.0;
+	maxThicknessToMedialRatio	0.5;
+	nMedialAxisIter	100;
+	nSmoothNormals	3;
+	slipFeatureAngle	30.0;
+	nRelaxIter	5;
+	nBufferCellsNoExtrude	0;
+	nLayerIter	50;
+	nRelaxedIter	20;
+	detectExtrusionIsland	true;
+	nOuterIter	1;
+}
+meshQualityControls
+{
+	maxNonOrtho	65.0;
+	maxBoundarySkewness	20.0;
+	maxInternalSkewness	4.0;
+	maxConcave	80.0;
+	minVol	1.0E-14;
+	minTetQuality	1.0E-20;
+	minArea	-1.0;
+	minTwist	0.02;
+	minTriangleTwist	-1.0;
+	minDeterminant	0.01;
+	minFaceWeight	0.05;
+	minVolRatio	0.01;
+	minVolCollapseRatio	0.1;
+	nSmoothScale	4;
+	errorReduction	0.75;
+	relaxed
+	{
+		maxNonOrtho	75.0;
+	}
+}
+mergeTolerance	1.0E-6;
+debug	0;

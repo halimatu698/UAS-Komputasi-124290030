@@ -1,0 +1,54 @@
+FoamFile
+{
+	version	2.0;
+	format	ascii;
+	class	polyBoundaryMesh;
+	location	"constant/polyMesh";
+	object	boundary;
+	arch	"LSB;label=32;scalar=64";
+}
+7
+(
+	inlet
+	{
+		type	patch;
+		startFace	408099;
+		nFaces	432;
+	}
+	outlet
+	{
+		type	patch;
+		startFace	408531;
+		nFaces	432;
+	}
+	right
+	{
+		type	symmetry;
+		startFace	408963;
+		nFaces	576;
+	}
+	left
+	{
+		type	symmetry;
+		startFace	409539;
+		nFaces	576;
+	}
+	bottom
+	{
+		type	wall;
+		startFace	410115;
+		nFaces	3753;
+	}
+	top
+	{
+		type	symmetry;
+		startFace	413868;
+		nFaces	768;
+	}
+	buildings
+	{
+		type	wall;
+		startFace	414636;
+		nFaces	36748;
+	}
+)

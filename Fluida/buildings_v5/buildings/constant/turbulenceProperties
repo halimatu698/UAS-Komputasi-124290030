@@ -1,0 +1,30 @@
+FoamFile
+{
+	version	2.0;
+	class	dictionary;
+	format	ascii;
+	location	"constant";
+	object	turbulenceProperties;
+}
+simulationType	RAS;
+RAS
+{
+	turbulence	true;
+	printCoeffs	true;
+	RASModel	RNGkEpsilon;
+	RNGkEpsilonCoeffs
+	{
+		eta0	4.38;
+		sigmak	0.71942;
+		sigmaEps	0.71942;
+		Cmu	0.0845;
+		C1	1.42;
+		beta	0.012;
+		C2	1.68;
+	}
+	delta	cubeRootVol;
+	cubeRootVolCoeffs
+	{
+		deltaCoeff	1.0;
+	}
+}

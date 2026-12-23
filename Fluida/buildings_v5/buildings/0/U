@@ -1,0 +1,49 @@
+FoamFile
+{
+	version	2.0;
+	format	binary;
+	class	volVectorField;
+	location	"0";
+	object	U;
+	arch	"LSB;label=32;scalar=64";
+}
+dimensions	[0 1 -1 0 0 0 0];
+internalField	uniform (0 0 0);
+boundaryField
+{
+	inlet
+	{
+		type	atmBoundaryLayerInletVelocity;
+		flowDir	(1 0 0);
+		zDir	(0 0 1);
+		Uref	5.0;
+		Zref	1.0;
+		z0	uniform 0.1;
+		d	uniform 0.0;
+	}
+	outlet
+	{
+		type	pressureInletOutletVelocity;
+		value	uniform (0 0 0);
+	}
+	right
+	{
+		type	symmetry;
+	}
+	left
+	{
+		type	symmetry;
+	}
+	bottom
+	{
+		type	noSlip;
+	}
+	top
+	{
+		type	symmetry;
+	}
+	buildings
+	{
+		type	noSlip;
+	}
+}
